@@ -1,4 +1,4 @@
-FROM node:26.11.1-alpine3.24 AS ui-build
+FROM node:26.15.1-alpine3.24 AS ui-build
 WORKDIR /src/ui
 COPY ui/package.json ui/package-lock.json ./
 RUN npm install --global npm@12.2.0 --no-audit --no-fund && npm ci
