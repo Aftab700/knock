@@ -5,7 +5,7 @@ RUN npm install --global npm@12.2.0 --no-audit --no-fund && npm ci
 COPY ui/ ./
 RUN npm run build
 
-FROM golang:1.27.2-alpine3.24 AS go-build
+FROM golang:1.27.5-alpine3.24 AS go-build
 WORKDIR /src
 COPY go.mod go.sum ./
 COPY third_party/go-smtp/go.mod ./third_party/go-smtp/go.mod
