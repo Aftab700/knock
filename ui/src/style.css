@@ -390,6 +390,10 @@ tbody tr:hover { background: var(--surface-hover); }
 .event-list-entry { border-bottom: 1px solid var(--separator); }
 .event-list-entry:last-child { border-bottom: 0; }
 .event-select { flex: 0 0 34px; justify-content: center; }
+.event-star-space, .event-star, .event-star-display { flex: 0 0 34px; width: 34px; }
+.event-star, .event-star-display { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 1.2rem; }
+.event-star { padding: 0; border: 0; border-radius: 0; background: transparent; }
+.event-star.starred, .event-star-display { color: #b77900; }
 .event-selection-actions { margin-bottom: 10px; }
 .event-list-head, .event-row { display: grid; grid-template-columns: minmax(190px, 1.1fr) 82px minmax(180px, 2fr) minmax(135px, 1.2fr) minmax(115px, 1fr); align-items: center; gap: 10px; }
 .event-list-head, .event-row { flex: 1; min-width: 0; }

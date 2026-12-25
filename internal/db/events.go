@@ -13,6 +13,7 @@ import (
 
 type StoredEvent struct {
 	ID           int64           `json:"id"`
+	Starred      bool            `json:"starred"`
 	CreatedAt    time.Time       `json:"created_at"`
 	TimeZoneAbbr string          `json:"time_zone_abbr,omitempty"`
 	Protocol     string          `json:"protocol"`
@@ -39,6 +40,7 @@ type EventFilter struct {
 	UpTo        int64
 	Limit       int
 	MatchedOnly bool
+	StarredOnly bool
 }
 
 func (s *Store) ListEvents(ctx context.Context, filter EventFilter) ([]StoredEvent, error) {
@@ -77,6 +79,9 @@ func (s *Store) ListEvents(ctx context.Context, filter EventFilter) ([]StoredEve
 		}
 		add(column+" = $%d", filter.Value)
 	}
+	if filter.StarredOnly {
+		clauses = append(clauses, "starred")
+	}
 	if filter.MatchedOnly {
 		clauses = append(clauses, "EXISTS (SELECT 1 FROM rule_matches m WHERE m.event_id = events.id)")
 	}
@@ -93,7 +98,7 @@ func (s *Store) ListEvents(ctx context.Context, filter EventFilter) ([]StoredEve
 		filter.Limit = 50
 	}
 	args = append(args, filter.Limit)
-	query := `SELECT id, created_at, protocol, kind, host, zone, port, remote_addr,
+	query := `SELECT id, created_at, protocol, kind, host, zone, port, remote_addr, starred,
 		ARRAY(SELECT r.name FROM rule_matches m JOIN rules r ON r.id = m.rule_id WHERE m.event_id = events.id ORDER BY m.id)
 		FROM events WHERE ` + strings.Join(clauses, " AND ") + ` ORDER BY id DESC LIMIT $` + strconv.Itoa(len(args))
 	rows, err := s.DB.QueryContext(ctx, query, args...)
@@ -104,7 +109,7 @@ func (s *Store) ListEvents(ctx context.Context, filter EventFilter) ([]StoredEve
 	events := make([]StoredEvent, 0)
 	for rows.Next() {
 		var event StoredEvent
-		if err := rows.Scan(&event.ID, &event.CreatedAt, &event.Protocol, &event.Kind, &event.Host, &event.Zone, &event.Port, &event.Remote, pq.Array(&event.MatchedRules)); err != nil {
+		if err := rows.Scan(&event.ID, &event.CreatedAt, &event.Protocol, &event.Kind, &event.Host, &event.Zone, &event.Port, &event.Remote, &event.Starred, pq.Array(&event.MatchedRules)); err != nil {
 			return nil, err
 		}
 		event.CreatedAt = event.CreatedAt.UTC()
@@ -128,12 +133,19 @@ func (s *Store) DeleteEvents(ctx context.Context, zoneID int64, ids []int64) (in
 	return result.RowsAffected()
 }
 
+// SetEventStarred updates one interaction in the authorized zone.
+func (s *Store) SetEventStarred(ctx context.Context, zoneID, eventID int64, starred bool) error {
+	return s.DB.QueryRowContext(ctx, `UPDATE events SET starred = $3
+		WHERE id = $2 AND zone = (SELECT name FROM zones WHERE id = $1 AND name <> apex)
+		RETURNING id`, zoneID, eventID, starred).Scan(&eventID)
+}
+
 func (s *Store) GetEvent(ctx context.Context, id int64, zone string) (StoredEvent, error) {
 	var event StoredEvent
-	err := s.DB.QueryRowContext(ctx, `SELECT id, created_at, protocol, kind, host, zone, port, remote_addr, data, COALESCE(response_raw, ''),
+	err := s.DB.QueryRowContext(ctx, `SELECT id, created_at, protocol, kind, host, zone, port, remote_addr, starred, data, COALESCE(response_raw, ''),
 		ARRAY(SELECT r.name FROM rule_matches m JOIN rules r ON r.id = m.rule_id WHERE m.event_id = events.id ORDER BY m.id)
 		FROM events WHERE id = $1 AND zone = $2`, id, zone).
-		Scan(&event.ID, &event.CreatedAt, &event.Protocol, &event.Kind, &event.Host, &event.Zone, &event.Port, &event.Remote, &event.Data, &event.ResponseRaw, pq.Array(&event.MatchedRules))
+		Scan(&event.ID, &event.CreatedAt, &event.Protocol, &event.Kind, &event.Host, &event.Zone, &event.Port, &event.Remote, &event.Starred, &event.Data, &event.ResponseRaw, pq.Array(&event.MatchedRules))
 	if err == nil {
 		event.CreatedAt = event.CreatedAt.UTC()
 	}

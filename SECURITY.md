@@ -54,9 +54,9 @@ Treat each `sites/<domain>/` folder as a public document root. Give write access
 
 A separate dashboard domain delegated to Knock can use automatic TLS while staying outside `KNOCK_DOMAINS`. Its DNS authority serves only the dashboard address, nameserver/authority records, and ACME challenges; other subdomains return NXDOMAIN. It is not registered in the payload domain registry or database, and its DNS queries bypass capture storage and rule evaluation. Keep it outside the payload apex list and domains added through the API to preserve this isolation.
 
-The Administrator can configure per-zone interaction retention by age and count. Retention runs in the background with one database connection and deletes up to 1,000 interactions per zone per pass. Review capture storage usage, especially when retention is disabled or traffic exceeds the cleanup rate. SMTP never forwards or queues mail.
+The Administrator can configure per-zone interaction retention by age and count. Retention runs in the background with one database connection and deletes up to 1,000 interactions per zone per pass. Starred interactions are exempt from automatic retention and count toward the limit; the limit can be exceeded if stars alone exceed it. Review capture storage usage, especially when retention is disabled, interactions are starred, or traffic exceeds the cleanup rate. SMTP never forwards or queues mail.
 
-The Administrator and Zone managers can manually delete up to 100 selected interactions per request. The API authorizes the requested zone and scopes deletion to its interaction IDs.
+The Administrator and Zone managers can star interactions in their zones and manually delete up to 100 selected interactions per request. The API authorizes the requested zone and scopes deletion to its interaction IDs.
 
 ## Verification
 

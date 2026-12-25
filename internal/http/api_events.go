@@ -69,6 +69,13 @@ func (a *API) listEvents(w http.ResponseWriter, r *http.Request, user auth.User)
 			return
 		}
 	}
+	if raw := values.Get("starred"); raw != "" {
+		filter.StarredOnly, err = strconv.ParseBool(raw)
+		if err != nil {
+			a.fail(w, http.StatusBadRequest, "invalid starred filter")
+			return
+		}
+	}
 	switch filter.Field {
 	case "", "method", "dns_type", "smtp_from", "remote_addr":
 	default:
@@ -211,4 +218,41 @@ func (a *API) deleteEvents(w http.ResponseWriter, r *http.Request, user auth.Use
 		return
 	}
 	a.write(w, http.StatusOK, map[string]int64{"deleted": deleted})
+}
+
+func (a *API) starEvent(w http.ResponseWriter, r *http.Request, user auth.User) {
+	zoneID, err := queryID(r, "zone_id")
+	if err != nil {
+		a.fail(w, http.StatusBadRequest, err.Error())
+		return
+	}
+	if _, ok := a.allowedZone(w, r, user, zoneID, roles.ZoneManager); !ok {
+		return
+	}
+	eventID, err := pathID(r, "eventID")
+	if err != nil {
+		a.fail(w, http.StatusBadRequest, err.Error())
+		return
+	}
+	var input struct {
+		Starred *bool `json:"starred"`
+	}
+	if err := readJSONLimit(w, r, &input, 1024); err != nil {
+		a.fail(w, http.StatusBadRequest, err.Error())
+		return
+	}
+	if input.Starred == nil {
+		a.fail(w, http.StatusBadRequest, "starred must be a boolean")
+		return
+	}
+	err = a.Store.SetEventStarred(r.Context(), zoneID, eventID, *input.Starred)
+	if errors.Is(err, sql.ErrNoRows) {
+		a.fail(w, http.StatusNotFound, "event not found")
+		return
+	}
+	if err != nil {
+		a.internal(w, "update interaction star", err)
+		return
+	}
+	a.write(w, http.StatusOK, map[string]bool{"starred": *input.Starred})
 }

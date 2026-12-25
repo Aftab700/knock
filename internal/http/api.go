@@ -86,6 +86,7 @@ func (a *API) Handler() http.Handler {
 	mux.HandleFunc("DELETE /api/zones/{zoneID}/members/{userID}", a.require(a.deleteMember))
 	mux.HandleFunc("GET /api/events", a.require(a.listEvents))
 	mux.HandleFunc("GET /api/events/{eventID}", a.require(a.getEvent))
+	mux.HandleFunc("PUT /api/events/{eventID}/star", a.require(a.starEvent))
 	mux.HandleFunc("POST /api/events/delete", a.require(a.deleteEvents))
 	mux.HandleFunc("GET /api/rules", a.require(a.listRules))
 	mux.HandleFunc("GET /api/templates", a.require(a.listTemplates))

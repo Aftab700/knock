@@ -67,8 +67,8 @@ func (s *Store) PruneInteractions(ctx context.Context, zoneID int64) (deleted in
 	}
 
 	if policy.MaxAgeDays > 0 {
-		result, err := tx.ExecContext(ctx, `DELETE FROM events WHERE id IN (
-			SELECT id FROM events WHERE zone = $1
+		result, err := tx.ExecContext(ctx, `DELETE FROM events WHERE NOT starred AND id IN (
+			SELECT id FROM events WHERE zone = $1 AND NOT starred
 				AND created_at < statement_timestamp() - make_interval(hours => $2::integer * 24)
 			ORDER BY created_at, id LIMIT $3
 		)`, zone, policy.MaxAgeDays, RetentionBatchSize)
@@ -81,14 +81,17 @@ func (s *Store) PruneInteractions(ctx context.Context, zoneID int64) (deleted in
 		}
 	}
 	if policy.MaxCount > 0 && deleted < RetentionBatchSize {
-		// Keep the newest IDs, matching dashboard ordering. Allow capture
+		// Starred interactions count toward the limit but are never deleted.
+		// Keep the newest unstarred IDs in any remaining slots. Allow capture
 		// handlers time to finish saving rule matches and responses.
-		result, err := tx.ExecContext(ctx, `DELETE FROM events WHERE id IN (
-			SELECT id FROM events WHERE zone = $1
-				AND id < (SELECT id FROM events WHERE zone = $1 ORDER BY id DESC LIMIT 1 OFFSET $2)
+		result, err := tx.ExecContext(ctx, `DELETE FROM events WHERE NOT starred AND id IN (
+			SELECT id FROM events WHERE zone = $1 AND NOT starred
+				AND id <= (SELECT id FROM events WHERE zone = $1 AND NOT starred
+					ORDER BY id DESC LIMIT 1 OFFSET GREATEST($2::bigint -
+						(SELECT count(*) FROM (SELECT 1 FROM events WHERE zone = $1 AND starred LIMIT $2) AS stars), 0))
 				AND created_at < statement_timestamp() - interval '1 minute'
 			ORDER BY id LIMIT $3
-		)`, zone, policy.MaxCount-1, RetentionBatchSize-deleted)
+		)`, zone, policy.MaxCount, RetentionBatchSize-deleted)
 		if err != nil {
 			return 0, err
 		}

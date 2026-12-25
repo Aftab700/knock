@@ -35,6 +35,8 @@
   let regexMode = false;
   let protocol = '';
   let matchFilter = '';
+  let starFilter = '';
+  let starringID = 0;
   let field = '';
   let value = '';
   let advanced = false;
@@ -48,7 +50,7 @@
   let hasOlder = false;
   let hasSnapshot = false;
   let inFlight = null;
-  $: activeFilters = [search, protocol, matchFilter, field].filter(Boolean).length;
+  $: activeFilters = [search, protocol, matchFilter, starFilter, field].filter(Boolean).length;
   $: canDelete = canDeleteInteractions(zone.role);
   $: selectionDisabled = loading || refreshing || deleting || !!timer;
 
@@ -61,7 +63,7 @@
     }
     loadEvents();
     const interval = setInterval(() => {
-      if (live && !checkedEventIDs.length && !deleting && history.length === 0 && !selected && !detailLoadingID && document.visibilityState === 'visible' && !inFlight && !timer) {
+      if (live && !checkedEventIDs.length && !deleting && !starringID && history.length === 0 && !selected && !detailLoadingID && document.visibilityState === 'visible' && !inFlight && !timer) {
         loadEvents({ background: true, incremental: hasSnapshot });
       }
     }, 3000);
@@ -86,6 +88,7 @@
     if (search.trim()) params.set(regexMode ? 'regex' : 'search', search.trim());
     if (protocol) params.set('protocol', protocol);
     if (matchFilter === 'matched') params.set('matched', 'true');
+    if (starFilter === 'starred') params.set('starred', 'true');
     if (field && value.trim()) { params.set('field', field); params.set('value', value.trim()); }
     if (history.length) params.set('before', String(history.at(-1)));
     else if (incremental) params.set('after', String(cursor));
@@ -137,7 +140,7 @@
     clearTimeout(timer);
     timer = null;
     hasSnapshot = false;
-    search = protocol = matchFilter = field = value = '';
+    search = protocol = matchFilter = starFilter = field = value = '';
     regexMode = false;
     history = [];
     checkedEventIDs = [];
@@ -260,11 +263,30 @@
     deleteNotice = '';
   }
 
+  async function toggleStar(event) {
+    if (!canDelete || starringID) return;
+    if (inFlight) cancelLoad();
+    starringID = event.id;
+    error = '';
+    try {
+      const result = await request(`/events/${event.id}/star?zone_id=${zone.id}`, {
+        method: 'PUT', body: JSON.stringify({ starred: !event.starred }),
+      });
+      if (destroyed) return;
+      events = events.map((entry) => entry.id === event.id ? { ...entry, starred: result.starred } : entry);
+      if (selected?.id === event.id) selected = { ...selected, starred: result.starred };
+      if (starFilter && !result.starred) await loadEvents();
+    } catch (cause) {
+      if (!destroyed) error = cause.message;
+    } finally { starringID = 0; }
+  }
+
   async function deleteSelected() {
     const ids = checkedEventIDs;
     if (!canDelete || selectionDisabled || !ids.length) return;
     const subject = ids.length === 1 ? '1 interaction' : `${ids.length} interactions`;
-    const confirmed = await confirmDialog.ask(`Delete ${subject}?`, 'This permanently removes the selected interactions and their rule matches.', 'Delete interactions');
+    const message = events.some((event) => ids.includes(event.id) && event.starred) ? 'This permanently removes the selected interactions, including starred interactions, and their rule matches.' : 'This permanently removes the selected interactions and their rule matches.';
+    const confirmed = await confirmDialog.ask(`Delete ${subject}?`, message, 'Delete interactions');
     if (!confirmed || destroyed || !canDelete) return;
     deleting = true;
     error = '';
@@ -376,6 +398,7 @@
   </div>
   {#if advanced}
     <div class="filter-grid advanced-filters">
+      <label>Starred<Dropdown label="Starred" bind:value={starFilter} on:change={applyFilters} options={[{ value: '', label: 'All interactions' }, { value: 'starred', label: 'Starred only' }]} /></label>
       <label>Rule match<Dropdown label="Rule match" bind:value={matchFilter} on:change={applyFilters} options={[{ value: '', label: 'All interactions' }, { value: 'matched', label: 'Matched a rule' }]} /></label>
       <label>Field<Dropdown label="Field" bind:value={field} on:change={applyFilters} options={[{ value: '', label: 'Any field' }, { value: 'method', label: 'HTTP method' }, { value: 'dns_type', label: 'DNS type' }, { value: 'smtp_from', label: 'SMTP sender' }, { value: 'remote_addr', label: 'Remote address' }]} /></label>
       <label>Exact value<input placeholder="Field value" maxlength="256" bind:value={value} on:input={applyFilters} disabled={!field} /></label>
@@ -392,11 +415,17 @@
       <div bind:this={eventList} class="event-list" aria-label="Interactions">
         <div class="event-list-header">
           {#if canDelete}<span class="checkbox event-select"><input type="checkbox" aria-label="Select all interactions on this page" checked={events.length > 0 && checkedEventIDs.length === events.length} indeterminate={checkedEventIDs.length > 0 && checkedEventIDs.length < events.length} disabled={selectionDisabled || !events.length} on:change={(event) => checkPage(event.currentTarget.checked)} /></span>{/if}
+          <span class="event-star-space" aria-hidden="true"></span>
           <div class="event-list-head" aria-hidden="true"><span>Timestamp</span><span>Protocol</span><span>Host</span><span>Remote address</span><span>Matched rules</span></div>
         </div>
         {#each events as event (event.id)}
           <div class="event-list-entry">
           {#if canDelete}<span class="checkbox event-select"><input type="checkbox" aria-label={`Select interaction ${event.id}`} checked={checkedEventIDs.includes(event.id)} disabled={selectionDisabled} on:change={(change) => checkEvent(event.id, change.currentTarget.checked)} /></span>{/if}
+          {#if canDelete}
+            <button type="button" class="event-star" class:starred={event.starred} aria-label={`${event.starred ? 'Unstar' : 'Star'} interaction ${event.id}`} aria-pressed={!!event.starred} title={event.starred ? 'Remove star' : 'Star to protect from retention'} disabled={!!starringID} on:click={() => toggleStar(event)}>{event.starred ? '★' : '☆'}</button>
+          {:else}
+            <span class="event-star-display" aria-label={event.starred ? 'Starred interaction' : undefined} title={event.starred ? 'Protected from retention' : undefined}>{event.starred ? '★' : ''}</span>
+          {/if}
           <button type="button" data-event-id={event.id} class:selected={selected?.id === event.id || detailLoadingID === event.id} class="event-row" aria-expanded={selected?.id === event.id || detailLoadingID === event.id} aria-controls={selected?.id === event.id || detailLoadingID === event.id ? `event-detail-${event.id}` : undefined} on:click={() => showEvent(event)} on:dblclick={() => showEvent(event, true)}>
             <span class="event-time"><time datetime={event.created_at}>{formatTimestamp(event.created_at, event.time_zone_abbr, timeZone)}</time></span>
             <span><span class="protocol {event.protocol}">{event.protocol}</span></span>

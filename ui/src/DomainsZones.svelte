@@ -161,7 +161,7 @@
   <form on:submit={saveRetention} class="stacked-form">
     <label>Maximum age in days<input type="number" min="0" max="36500" step="1" required bind:value={maxAgeDays} disabled={busy} /></label>
     <label>Maximum interactions<input type="number" min="0" max="1000000" step="1" required bind:value={maxCount} disabled={busy} /></label>
-    <p class="hint">Use 0 to turn off either limit. Knock permanently deletes expired interactions and removes the oldest interactions when the count exceeds the limit. Saved limits also apply to existing interactions.</p>
+    <p class="hint">Use 0 to turn off either limit. Knock permanently deletes expired interactions and removes the oldest interactions when the count exceeds the limit. Starred interactions are protected from automatic deletion and count toward the limit; they can cause the limit to be exceeded. Saved limits also apply to existing interactions.</p>
     <div class="form-actions"><button type="button" disabled={busy} on:click={() => retentionDialog.close()}>Cancel</button><button class="primary" disabled={busy}>{busy ? 'Saving…' : 'Save retention policy'}</button></div>
   </form>
 </dialog>

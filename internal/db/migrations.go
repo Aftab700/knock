@@ -22,6 +22,16 @@ var migrationSteps = [...]migrationStep{
 	{name: "003_manage_templates", apply: applyManageTemplates},
 	{name: "004_interaction_retention", apply: applyInteractionRetention},
 	{name: "005_dns_response_sequence", apply: applyDNSResponseSequence},
+	{name: "006_starred_interactions", apply: applyStarredInteractions},
+}
+
+func applyStarredInteractions(ctx context.Context, tx *sql.Tx) error {
+	schema, err := migrationFiles.ReadFile("migrations/006_starred_interactions.sql")
+	if err != nil {
+		return fmt.Errorf("read starred interactions migration: %w", err)
+	}
+	_, err = tx.ExecContext(ctx, string(schema))
+	return err
 }
 
 func applyDNSResponseSequence(ctx context.Context, tx *sql.Tx) error {
