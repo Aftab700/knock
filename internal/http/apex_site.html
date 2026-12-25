@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{domain}}</title>
+  <style>
+    :root { color-scheme: light; background: #f8f7f3; color: #242c26; }
+    * { box-sizing: border-box; }
+    body { max-width: 72rem; margin: auto; padding: 0 clamp(1.5rem, 6vw, 5rem); }
+    header { padding: 2rem 0; border-bottom: 1px solid #d9ddd3; }
+    header a { color: inherit; font-weight: 650; text-decoration: none; overflow-wrap: anywhere; }
+    header, p { font-family: Inter, system-ui, sans-serif; }
+    main { padding: clamp(4rem, 14vw, 10rem) 0; }
+    h1 { margin: 0; font: 400 clamp(3.5rem, 13vw, 8rem)/1 "Instrument Serif", Georgia, serif; letter-spacing: -.06em; }
+    p { margin: 1.5rem 0 0; color: #48544a; font-size: 1.125rem; line-height: 1.6; }
+    .accent { width: 3rem; height: .25rem; margin-bottom: 2rem; background: #5c795f; }
+  </style>
+</head>
+<body>
+  <header><a href="/">{{domain}}</a></header>
+  <main>
+    <div class="accent" aria-hidden="true"></div>
+    <h1>Welcome.</h1>
+    <p>Thanks for visiting {{domain}}.</p>
+  </main>
+</body>
+</html>

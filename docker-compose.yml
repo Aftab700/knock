@@ -1,0 +1,72 @@
+services:
+  db:
+    image: postgres:${KNOCK_POSTGRES_VERSION:-18}-alpine
+    restart: unless-stopped
+    environment:
+      # Explicit PGDATA preserves the volume layout used before PostgreSQL 18.
+      PGDATA: /var/lib/postgresql/data
+      POSTGRES_DB: knock
+      POSTGRES_USER: knock
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U knock -d knock"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: ${DATABASE_URL:?Set DATABASE_URL}
+      KNOCK_DOMAINS: ${KNOCK_DOMAINS:?Set KNOCK_DOMAINS}
+      KNOCK_PUBLIC_IP: ${KNOCK_PUBLIC_IP:-}
+      KNOCK_PUBLIC_IPV6: ${KNOCK_PUBLIC_IPV6:-}
+      KNOCK_ACME_EMAIL: ${KNOCK_ACME_EMAIL:?Set KNOCK_ACME_EMAIL}
+      KNOCK_ADMIN_USERNAME: ${KNOCK_ADMIN_USERNAME:-}
+      KNOCK_ADMIN_PASSWORD: ${KNOCK_ADMIN_PASSWORD:-}
+      KNOCK_DASHBOARD_PORT: ${KNOCK_DASHBOARD_PORT:-8080}
+      KNOCK_CAPTURE_CONCURRENCY: ${KNOCK_CAPTURE_CONCURRENCY:-auto}
+      KNOCK_DASHBOARD_DOMAIN: ${KNOCK_DASHBOARD_DOMAIN:-}
+      KNOCK_DASHBOARD_CERT_FILE: ${KNOCK_DASHBOARD_CERT_FILE:-}
+      KNOCK_DASHBOARD_KEY_FILE: ${KNOCK_DASHBOARD_KEY_FILE:-}
+      KNOCK_RULE_WEBHOOK_URL: ${KNOCK_RULE_WEBHOOK_URL:-}
+      KNOCK_RULE_WEBHOOK_IDS: ${KNOCK_RULE_WEBHOOK_IDS:-}
+      KNOCK_CERT_STORAGE: /data/certs
+      KNOCK_SITE_DIR: /data/sites
+    cap_add:
+      - NET_BIND_SERVICE
+    sysctls:
+      net.ipv4.ip_unprivileged_port_start: "0"
+    ports:
+      - "53:53/udp"
+      - "[::]:53:53/udp"
+      - "53:53/tcp"
+      - "[::]:53:53/tcp"
+      - "80:80/tcp"
+      - "[::]:80:80/tcp"
+      - "443:443/tcp"
+      - "[::]:443:443/tcp"
+      - "${KNOCK_DASHBOARD_PORT:-8080}:${KNOCK_DASHBOARD_PORT:-8080}/tcp"
+      - "[::]:${KNOCK_DASHBOARD_PORT:-8080}:${KNOCK_DASHBOARD_PORT:-8080}/tcp"
+      - "25:25/tcp"
+      - "[::]:25:25/tcp"
+      - "465:465/tcp"
+      - "[::]:465:465/tcp"
+      - "587:587/tcp"
+      - "[::]:587:587/tcp"
+      - "2525:2525/tcp"
+      - "[::]:2525:2525/tcp"
+    volumes:
+      - cert_data:/data/certs
+      - ./certs/dashboard:/data/dashboard:ro
+      - ./sites:/data/sites:ro
+
+volumes:
+  postgres_data:
+  cert_data:

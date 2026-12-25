@@ -1,0 +1,5204 @@
+{
+  "year": 2026,
+  "zones": [
+    {
+      "value": "Africa/Abidjan",
+      "aliases": [
+        "Africa/Accra",
+        "Africa/Bamako",
+        "Africa/Banjul",
+        "Africa/Conakry",
+        "Africa/Dakar",
+        "Africa/Freetown",
+        "Africa/Lome",
+        "Africa/Nouakchott",
+        "Africa/Ouagadougou",
+        "Africa/Timbuktu",
+        "Atlantic/Reykjavik",
+        "Atlantic/St_Helena",
+        "Iceland"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Algiers",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Bissau",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Cairo",
+      "aliases": [
+        "Egypt"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1776981600,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1793307600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Casablanca",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "+01"
+        },
+        {
+          "start": 1771120800,
+          "offset": 0,
+          "abbreviation": "+00"
+        },
+        {
+          "start": 1774144800,
+          "offset": 3600,
+          "abbreviation": "+01"
+        },
+        {
+          "start": 1789866000,
+          "offset": 0,
+          "abbreviation": "+00"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Ceuta",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Africa/El_Aaiun",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "+01"
+        },
+        {
+          "start": 1771120800,
+          "offset": 0,
+          "abbreviation": "+00"
+        },
+        {
+          "start": 1774144800,
+          "offset": 3600,
+          "abbreviation": "+01"
+        },
+        {
+          "start": 1789866000,
+          "offset": 0,
+          "abbreviation": "+00"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Johannesburg",
+      "aliases": [
+        "Africa/Maseru",
+        "Africa/Mbabane"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "SAST"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Juba",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "CAT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Khartoum",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "CAT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Lagos",
+      "aliases": [
+        "Africa/Bangui",
+        "Africa/Brazzaville",
+        "Africa/Douala",
+        "Africa/Kinshasa",
+        "Africa/Libreville",
+        "Africa/Luanda",
+        "Africa/Malabo",
+        "Africa/Niamey",
+        "Africa/Porto-Novo"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "WAT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Maputo",
+      "aliases": [
+        "Africa/Blantyre",
+        "Africa/Bujumbura",
+        "Africa/Gaborone",
+        "Africa/Harare",
+        "Africa/Kigali",
+        "Africa/Lubumbashi",
+        "Africa/Lusaka"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "CAT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Monrovia",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Nairobi",
+      "aliases": [
+        "Africa/Addis_Ababa",
+        "Africa/Asmara",
+        "Africa/Asmera",
+        "Africa/Dar_es_Salaam",
+        "Africa/Djibouti",
+        "Africa/Kampala",
+        "Africa/Mogadishu",
+        "Indian/Antananarivo",
+        "Indian/Comoro",
+        "Indian/Mayotte"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "EAT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Ndjamena",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "WAT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Sao_Tome",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Tripoli",
+      "aliases": [
+        "Libya"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Tunis",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Africa/Windhoek",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "CAT"
+        }
+      ]
+    },
+    {
+      "value": "America/Adak",
+      "aliases": [
+        "America/Atka",
+        "US/Aleutian"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -36000,
+          "abbreviation": "HST"
+        },
+        {
+          "start": 1772971200,
+          "offset": -32400,
+          "abbreviation": "HDT"
+        },
+        {
+          "start": 1793530800,
+          "offset": -36000,
+          "abbreviation": "HST"
+        }
+      ]
+    },
+    {
+      "value": "America/Anchorage",
+      "aliases": [
+        "US/Alaska"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        },
+        {
+          "start": 1772967600,
+          "offset": -28800,
+          "abbreviation": "AKDT"
+        },
+        {
+          "start": 1793527200,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        }
+      ]
+    },
+    {
+      "value": "America/Araguaina",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Buenos_Aires",
+      "aliases": [
+        "America/Buenos_Aires"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Catamarca",
+      "aliases": [
+        "America/Argentina/ComodRivadavia",
+        "America/Catamarca"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Cordoba",
+      "aliases": [
+        "America/Cordoba",
+        "America/Rosario"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Jujuy",
+      "aliases": [
+        "America/Jujuy"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/La_Rioja",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Mendoza",
+      "aliases": [
+        "America/Mendoza"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Rio_Gallegos",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Salta",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/San_Juan",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/San_Luis",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Tucuman",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Argentina/Ushuaia",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Asuncion",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Bahia",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Bahia_Banderas",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Barbados",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Belem",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Belize",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Boa_Vista",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Bogota",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "America/Boise",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        },
+        {
+          "start": 1772960400,
+          "offset": -21600,
+          "abbreviation": "MDT"
+        },
+        {
+          "start": 1793520000,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Cambridge_Bay",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        },
+        {
+          "start": 1772960400,
+          "offset": -21600,
+          "abbreviation": "MDT"
+        },
+        {
+          "start": 1793520000,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Campo_Grande",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Cancun",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Caracas",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Cayenne",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Chicago",
+      "aliases": [
+        "CST6CDT",
+        "US/Central"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Chihuahua",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Ciudad_Juarez",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        },
+        {
+          "start": 1772960400,
+          "offset": -21600,
+          "abbreviation": "MDT"
+        },
+        {
+          "start": 1793520000,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Costa_Rica",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Coyhaique",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Cuiaba",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Danmarkshavn",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "America/Dawson",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Dawson_Creek",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Denver",
+      "aliases": [
+        "America/Shiprock",
+        "MST7MDT",
+        "Navajo",
+        "US/Mountain"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        },
+        {
+          "start": 1772960400,
+          "offset": -21600,
+          "abbreviation": "MDT"
+        },
+        {
+          "start": 1793520000,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Detroit",
+      "aliases": [
+        "US/Michigan"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Edmonton",
+      "aliases": [
+        "America/Yellowknife",
+        "Canada/Mountain"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        },
+        {
+          "start": 1772960400,
+          "offset": -21600,
+          "abbreviation": "MDT"
+        },
+        {
+          "start": 1793520000,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Eirunepe",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "America/El_Salvador",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Fort_Nelson",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Fortaleza",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Glace_Bay",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        },
+        {
+          "start": 1772949600,
+          "offset": -10800,
+          "abbreviation": "ADT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Goose_Bay",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        },
+        {
+          "start": 1772949600,
+          "offset": -10800,
+          "abbreviation": "ADT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Grand_Turk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Guatemala",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Guayaquil",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "America/Guyana",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Halifax",
+      "aliases": [
+        "Canada/Atlantic"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        },
+        {
+          "start": 1772949600,
+          "offset": -10800,
+          "abbreviation": "ADT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Havana",
+      "aliases": [
+        "Cuba"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772946000,
+          "offset": -14400,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -18000,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Hermosillo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Indianapolis",
+      "aliases": [
+        "America/Fort_Wayne",
+        "America/Indianapolis",
+        "US/East-Indiana"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Knox",
+      "aliases": [
+        "America/Knox_IN",
+        "US/Indiana-Starke"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Marengo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Petersburg",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Tell_City",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Vevay",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Vincennes",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Indiana/Winamac",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Inuvik",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        },
+        {
+          "start": 1772960400,
+          "offset": -21600,
+          "abbreviation": "MDT"
+        },
+        {
+          "start": 1793520000,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Iqaluit",
+      "aliases": [
+        "America/Pangnirtung"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Jamaica",
+      "aliases": [
+        "Jamaica"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Juneau",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        },
+        {
+          "start": 1772967600,
+          "offset": -28800,
+          "abbreviation": "AKDT"
+        },
+        {
+          "start": 1793527200,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        }
+      ]
+    },
+    {
+      "value": "America/Kentucky/Louisville",
+      "aliases": [
+        "America/Louisville"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Kentucky/Monticello",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/La_Paz",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Lima",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "America/Los_Angeles",
+      "aliases": [
+        "PST8PDT",
+        "US/Pacific"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -28800,
+          "abbreviation": "PST"
+        },
+        {
+          "start": 1772964000,
+          "offset": -25200,
+          "abbreviation": "PDT"
+        },
+        {
+          "start": 1793523600,
+          "offset": -28800,
+          "abbreviation": "PST"
+        }
+      ]
+    },
+    {
+      "value": "America/Maceio",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Managua",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Manaus",
+      "aliases": [
+        "Brazil/West"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Martinique",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Matamoros",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Mazatlan",
+      "aliases": [
+        "Mexico/BajaSur"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Menominee",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Merida",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Metlakatla",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        },
+        {
+          "start": 1772967600,
+          "offset": -28800,
+          "abbreviation": "AKDT"
+        },
+        {
+          "start": 1793527200,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        }
+      ]
+    },
+    {
+      "value": "America/Mexico_City",
+      "aliases": [
+        "Mexico/General"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Miquelon",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        },
+        {
+          "start": 1772946000,
+          "offset": -7200,
+          "abbreviation": "-02"
+        },
+        {
+          "start": 1793505600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Moncton",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        },
+        {
+          "start": 1772949600,
+          "offset": -10800,
+          "abbreviation": "ADT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Monterrey",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Montevideo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/New_York",
+      "aliases": [
+        "EST5EDT",
+        "US/Eastern"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Nome",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        },
+        {
+          "start": 1772967600,
+          "offset": -28800,
+          "abbreviation": "AKDT"
+        },
+        {
+          "start": 1793527200,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        }
+      ]
+    },
+    {
+      "value": "America/Noronha",
+      "aliases": [
+        "Brazil/DeNoronha"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -7200,
+          "abbreviation": "-02"
+        }
+      ]
+    },
+    {
+      "value": "America/North_Dakota/Beulah",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/North_Dakota/Center",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/North_Dakota/New_Salem",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Nuuk",
+      "aliases": [
+        "America/Godthab"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -7200,
+          "abbreviation": "-02"
+        },
+        {
+          "start": 1774746000,
+          "offset": -3600,
+          "abbreviation": "-01"
+        },
+        {
+          "start": 1792890000,
+          "offset": -7200,
+          "abbreviation": "-02"
+        }
+      ]
+    },
+    {
+      "value": "America/Ojinaga",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Panama",
+      "aliases": [
+        "America/Atikokan",
+        "America/Cayman",
+        "America/Coral_Harbour",
+        "EST"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Paramaribo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Phoenix",
+      "aliases": [
+        "America/Creston",
+        "MST",
+        "US/Arizona"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Port-au-Prince",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Porto_Velho",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "America/Puerto_Rico",
+      "aliases": [
+        "America/Anguilla",
+        "America/Antigua",
+        "America/Aruba",
+        "America/Blanc-Sablon",
+        "America/Curacao",
+        "America/Dominica",
+        "America/Grenada",
+        "America/Guadeloupe",
+        "America/Kralendijk",
+        "America/Lower_Princes",
+        "America/Marigot",
+        "America/Montserrat",
+        "America/Port_of_Spain",
+        "America/St_Barthelemy",
+        "America/St_Kitts",
+        "America/St_Lucia",
+        "America/St_Thomas",
+        "America/St_Vincent",
+        "America/Tortola",
+        "America/Virgin"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Punta_Arenas",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Rankin_Inlet",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Recife",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Regina",
+      "aliases": [
+        "Canada/Saskatchewan"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Resolute",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Rio_Branco",
+      "aliases": [
+        "America/Porto_Acre",
+        "Brazil/Acre"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "America/Santarem",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Santiago",
+      "aliases": [
+        "Chile/Continental"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        },
+        {
+          "start": 1775358000,
+          "offset": -14400,
+          "abbreviation": "-04"
+        },
+        {
+          "start": 1788667200,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Santo_Domingo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Sao_Paulo",
+      "aliases": [
+        "Brazil/East"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "America/Scoresbysund",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -7200,
+          "abbreviation": "-02"
+        },
+        {
+          "start": 1774746000,
+          "offset": -3600,
+          "abbreviation": "-01"
+        },
+        {
+          "start": 1792890000,
+          "offset": -7200,
+          "abbreviation": "-02"
+        }
+      ]
+    },
+    {
+      "value": "America/Sitka",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        },
+        {
+          "start": 1772967600,
+          "offset": -28800,
+          "abbreviation": "AKDT"
+        },
+        {
+          "start": 1793527200,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        }
+      ]
+    },
+    {
+      "value": "America/St_Johns",
+      "aliases": [
+        "Canada/Newfoundland"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -12600,
+          "abbreviation": "NST"
+        },
+        {
+          "start": 1772947800,
+          "offset": -9000,
+          "abbreviation": "NDT"
+        },
+        {
+          "start": 1793507400,
+          "offset": -12600,
+          "abbreviation": "NST"
+        }
+      ]
+    },
+    {
+      "value": "America/Swift_Current",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Tegucigalpa",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Thule",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        },
+        {
+          "start": 1772949600,
+          "offset": -10800,
+          "abbreviation": "ADT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "America/Tijuana",
+      "aliases": [
+        "America/Ensenada",
+        "America/Santa_Isabel",
+        "Mexico/BajaNorte"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -28800,
+          "abbreviation": "PST"
+        },
+        {
+          "start": 1772964000,
+          "offset": -25200,
+          "abbreviation": "PDT"
+        },
+        {
+          "start": 1793523600,
+          "offset": -28800,
+          "abbreviation": "PST"
+        }
+      ]
+    },
+    {
+      "value": "America/Toronto",
+      "aliases": [
+        "America/Montreal",
+        "America/Nassau",
+        "America/Nipigon",
+        "America/Thunder_Bay",
+        "Canada/Eastern"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "EST"
+        },
+        {
+          "start": 1772953200,
+          "offset": -14400,
+          "abbreviation": "EDT"
+        },
+        {
+          "start": 1793512800,
+          "offset": -18000,
+          "abbreviation": "EST"
+        }
+      ]
+    },
+    {
+      "value": "America/Vancouver",
+      "aliases": [
+        "Canada/Pacific"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -28800,
+          "abbreviation": "PST"
+        },
+        {
+          "start": 1772964000,
+          "offset": -25200,
+          "abbreviation": "PDT"
+        },
+        {
+          "start": 1793523600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Whitehorse",
+      "aliases": [
+        "Canada/Yukon"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "MST"
+        }
+      ]
+    },
+    {
+      "value": "America/Winnipeg",
+      "aliases": [
+        "America/Rainy_River",
+        "Canada/Central"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "CST"
+        },
+        {
+          "start": 1772956800,
+          "offset": -18000,
+          "abbreviation": "CDT"
+        },
+        {
+          "start": 1793516400,
+          "offset": -21600,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "America/Yakutat",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        },
+        {
+          "start": 1772967600,
+          "offset": -28800,
+          "abbreviation": "AKDT"
+        },
+        {
+          "start": 1793527200,
+          "offset": -32400,
+          "abbreviation": "AKST"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Casey",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "+08"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Davis",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Macquarie",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        },
+        {
+          "start": 1775318400,
+          "offset": 36000,
+          "abbreviation": "AEST"
+        },
+        {
+          "start": 1791043200,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Mawson",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Palmer",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Rothera",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Troll",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "+00"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "+02"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "+00"
+        }
+      ]
+    },
+    {
+      "value": "Antarctica/Vostok",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Almaty",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Amman",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Anadyr",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Aqtau",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Aqtobe",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Ashgabat",
+      "aliases": [
+        "Asia/Ashkhabad"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Atyrau",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Baghdad",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Baku",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Bangkok",
+      "aliases": [
+        "Asia/Phnom_Penh",
+        "Asia/Vientiane",
+        "Indian/Christmas"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Barnaul",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Beirut",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774735200,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792875600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Bishkek",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Chita",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "+09"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Colombo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 19800,
+          "abbreviation": "+0530"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Damascus",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Dhaka",
+      "aliases": [
+        "Asia/Dacca"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Dili",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "+09"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Dubai",
+      "aliases": [
+        "Asia/Muscat",
+        "Indian/Mahe",
+        "Indian/Reunion"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Dushanbe",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Famagusta",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Gaza",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774656000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792796400,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Hebron",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774656000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792796400,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Ho_Chi_Minh",
+      "aliases": [
+        "Asia/Saigon"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Hong_Kong",
+      "aliases": [
+        "Hongkong"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "HKT"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Hovd",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Irkutsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "+08"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Jakarta",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "WIB"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Jayapura",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "WIT"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Jerusalem",
+      "aliases": [
+        "Asia/Tel_Aviv",
+        "Israel"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "IST"
+        },
+        {
+          "start": 1774569600,
+          "offset": 10800,
+          "abbreviation": "IDT"
+        },
+        {
+          "start": 1792882800,
+          "offset": 7200,
+          "abbreviation": "IST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Kabul",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 16200,
+          "abbreviation": "+0430"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Kamchatka",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Karachi",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "PKT"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Kathmandu",
+      "aliases": [
+        "Asia/Katmandu"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 20700,
+          "abbreviation": "+0545"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Khandyga",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "+09"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Kolkata",
+      "aliases": [
+        "Asia/Calcutta"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 19800,
+          "abbreviation": "IST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Krasnoyarsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Kuching",
+      "aliases": [
+        "Asia/Brunei"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "+08"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Macau",
+      "aliases": [
+        "Asia/Macao"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Magadan",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Makassar",
+      "aliases": [
+        "Asia/Ujung_Pandang"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "WITA"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Manila",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "PST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Nicosia",
+      "aliases": [
+        "Europe/Nicosia"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Novokuznetsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Novosibirsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Omsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Oral",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Pontianak",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "WIB"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Pyongyang",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "KST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Qatar",
+      "aliases": [
+        "Asia/Bahrain"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Qostanay",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Qyzylorda",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Riyadh",
+      "aliases": [
+        "Antarctica/Syowa",
+        "Asia/Aden",
+        "Asia/Kuwait"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Sakhalin",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Samarkand",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Seoul",
+      "aliases": [
+        "ROK"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "KST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Shanghai",
+      "aliases": [
+        "Asia/Chongqing",
+        "Asia/Chungking",
+        "Asia/Harbin",
+        "PRC"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Singapore",
+      "aliases": [
+        "Asia/Kuala_Lumpur",
+        "Singapore"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "+08"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Srednekolymsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Taipei",
+      "aliases": [
+        "ROC"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "CST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Tashkent",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Tbilisi",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Tehran",
+      "aliases": [
+        "Iran"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 12600,
+          "abbreviation": "+0330"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Thimphu",
+      "aliases": [
+        "Asia/Thimbu"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Tokyo",
+      "aliases": [
+        "Japan"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "JST"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Tomsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Ulaanbaatar",
+      "aliases": [
+        "Asia/Choibalsan",
+        "Asia/Ulan_Bator"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "+08"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Urumqi",
+      "aliases": [
+        "Asia/Kashgar"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Ust-Nera",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "+10"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Vladivostok",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "+10"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Yakutsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "+09"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Yangon",
+      "aliases": [
+        "Asia/Rangoon",
+        "Indian/Cocos"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 23400,
+          "abbreviation": "+0630"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Yekaterinburg",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Asia/Yerevan",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Azores",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -3600,
+          "abbreviation": "-01"
+        },
+        {
+          "start": 1774746000,
+          "offset": 0,
+          "abbreviation": "+00"
+        },
+        {
+          "start": 1792890000,
+          "offset": -3600,
+          "abbreviation": "-01"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Bermuda",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "AST"
+        },
+        {
+          "start": 1772949600,
+          "offset": -10800,
+          "abbreviation": "ADT"
+        },
+        {
+          "start": 1793509200,
+          "offset": -14400,
+          "abbreviation": "AST"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Canary",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "WET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 3600,
+          "abbreviation": "WEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "WET"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Cape_Verde",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -3600,
+          "abbreviation": "-01"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Faroe",
+      "aliases": [
+        "Atlantic/Faeroe"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "WET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 3600,
+          "abbreviation": "WEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "WET"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Madeira",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "WET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 3600,
+          "abbreviation": "WEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "WET"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/South_Georgia",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -7200,
+          "abbreviation": "-02"
+        }
+      ]
+    },
+    {
+      "value": "Atlantic/Stanley",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Adelaide",
+      "aliases": [
+        "Australia/South"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 37800,
+          "abbreviation": "ACDT"
+        },
+        {
+          "start": 1775320200,
+          "offset": 34200,
+          "abbreviation": "ACST"
+        },
+        {
+          "start": 1791045000,
+          "offset": 37800,
+          "abbreviation": "ACDT"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Brisbane",
+      "aliases": [
+        "Australia/Queensland"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "AEST"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Broken_Hill",
+      "aliases": [
+        "Australia/Yancowinna"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 37800,
+          "abbreviation": "ACDT"
+        },
+        {
+          "start": 1775320200,
+          "offset": 34200,
+          "abbreviation": "ACST"
+        },
+        {
+          "start": 1791045000,
+          "offset": 37800,
+          "abbreviation": "ACDT"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Darwin",
+      "aliases": [
+        "Australia/North"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 34200,
+          "abbreviation": "ACST"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Eucla",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 31500,
+          "abbreviation": "+0845"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Hobart",
+      "aliases": [
+        "Australia/Currie",
+        "Australia/Tasmania"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        },
+        {
+          "start": 1775318400,
+          "offset": 36000,
+          "abbreviation": "AEST"
+        },
+        {
+          "start": 1791043200,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Lindeman",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "AEST"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Lord_Howe",
+      "aliases": [
+        "Australia/LHI"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        },
+        {
+          "start": 1775314800,
+          "offset": 37800,
+          "abbreviation": "+1030"
+        },
+        {
+          "start": 1791041400,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Melbourne",
+      "aliases": [
+        "Australia/Victoria"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        },
+        {
+          "start": 1775318400,
+          "offset": 36000,
+          "abbreviation": "AEST"
+        },
+        {
+          "start": 1791043200,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Perth",
+      "aliases": [
+        "Australia/West"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "AWST"
+        }
+      ]
+    },
+    {
+      "value": "Australia/Sydney",
+      "aliases": [
+        "Australia/ACT",
+        "Australia/Canberra",
+        "Australia/NSW"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        },
+        {
+          "start": 1775318400,
+          "offset": 36000,
+          "abbreviation": "AEST"
+        },
+        {
+          "start": 1791043200,
+          "offset": 39600,
+          "abbreviation": "AEDT"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT",
+      "aliases": [
+        "Etc/GMT+0",
+        "Etc/GMT-0",
+        "Etc/GMT0",
+        "Etc/Greenwich",
+        "GMT",
+        "GMT+0",
+        "GMT-0",
+        "GMT0",
+        "Greenwich"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+1",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -3600,
+          "abbreviation": "-01"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+10",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -36000,
+          "abbreviation": "-10"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+11",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -39600,
+          "abbreviation": "-11"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+12",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -43200,
+          "abbreviation": "-12"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+2",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -7200,
+          "abbreviation": "-02"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+3",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -10800,
+          "abbreviation": "-03"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+4",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -14400,
+          "abbreviation": "-04"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+5",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+6",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "-06"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+7",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -25200,
+          "abbreviation": "-07"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+8",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -28800,
+          "abbreviation": "-08"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT+9",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "-09"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-1",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "+01"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-10",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "+10"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-11",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-12",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-13",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 46800,
+          "abbreviation": "+13"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-14",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 50400,
+          "abbreviation": "+14"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-2",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "+02"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-3",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-4",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-5",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-6",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-7",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 25200,
+          "abbreviation": "+07"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-8",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 28800,
+          "abbreviation": "+08"
+        }
+      ]
+    },
+    {
+      "value": "Etc/GMT-9",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "+09"
+        }
+      ]
+    },
+    {
+      "value": "Etc/UTC",
+      "aliases": [
+        "Etc/UCT",
+        "Etc/Universal",
+        "Etc/Zulu",
+        "UCT",
+        "UTC",
+        "Universal",
+        "Zulu"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "UTC"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Andorra",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Astrakhan",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Athens",
+      "aliases": [
+        "EET"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Belgrade",
+      "aliases": [
+        "Europe/Ljubljana",
+        "Europe/Podgorica",
+        "Europe/Sarajevo",
+        "Europe/Skopje",
+        "Europe/Zagreb"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Berlin",
+      "aliases": [
+        "Arctic/Longyearbyen",
+        "Atlantic/Jan_Mayen",
+        "Europe/Copenhagen",
+        "Europe/Oslo",
+        "Europe/Stockholm"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Brussels",
+      "aliases": [
+        "CET",
+        "Europe/Amsterdam",
+        "Europe/Luxembourg",
+        "MET"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Bucharest",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Budapest",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Chisinau",
+      "aliases": [
+        "Europe/Tiraspol"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Dublin",
+      "aliases": [
+        "Eire"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        },
+        {
+          "start": 1774746000,
+          "offset": 3600,
+          "abbreviation": "IST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Gibraltar",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Helsinki",
+      "aliases": [
+        "Europe/Mariehamn"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Istanbul",
+      "aliases": [
+        "Asia/Istanbul",
+        "Turkey"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Kaliningrad",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Kirov",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "MSK"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Kyiv",
+      "aliases": [
+        "Europe/Kiev",
+        "Europe/Uzhgorod",
+        "Europe/Zaporozhye"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Lisbon",
+      "aliases": [
+        "Portugal",
+        "WET"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "WET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 3600,
+          "abbreviation": "WEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "WET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/London",
+      "aliases": [
+        "Europe/Belfast",
+        "Europe/Guernsey",
+        "Europe/Isle_of_Man",
+        "Europe/Jersey",
+        "GB",
+        "GB-Eire"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "GMT"
+        },
+        {
+          "start": 1774746000,
+          "offset": 3600,
+          "abbreviation": "BST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 0,
+          "abbreviation": "GMT"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Madrid",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Malta",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Minsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "+03"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Moscow",
+      "aliases": [
+        "W-SU"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "MSK"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Paris",
+      "aliases": [
+        "Europe/Monaco"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Prague",
+      "aliases": [
+        "Europe/Bratislava"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Riga",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Rome",
+      "aliases": [
+        "Europe/San_Marino",
+        "Europe/Vatican"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Samara",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Saratov",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Simferopol",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "MSK"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Sofia",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Tallinn",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Tirane",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Ulyanovsk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Vienna",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Vilnius",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 7200,
+          "abbreviation": "EET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 10800,
+          "abbreviation": "EEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 7200,
+          "abbreviation": "EET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Volgograd",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 10800,
+          "abbreviation": "MSK"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Warsaw",
+      "aliases": [
+        "Poland"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Europe/Zurich",
+      "aliases": [
+        "Europe/Busingen",
+        "Europe/Vaduz"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 3600,
+          "abbreviation": "CET"
+        },
+        {
+          "start": 1774746000,
+          "offset": 7200,
+          "abbreviation": "CEST"
+        },
+        {
+          "start": 1792890000,
+          "offset": 3600,
+          "abbreviation": "CET"
+        }
+      ]
+    },
+    {
+      "value": "Factory",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 0,
+          "abbreviation": "-00"
+        }
+      ]
+    },
+    {
+      "value": "Indian/Chagos",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 21600,
+          "abbreviation": "+06"
+        }
+      ]
+    },
+    {
+      "value": "Indian/Maldives",
+      "aliases": [
+        "Indian/Kerguelen"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 18000,
+          "abbreviation": "+05"
+        }
+      ]
+    },
+    {
+      "value": "Indian/Mauritius",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 14400,
+          "abbreviation": "+04"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Apia",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 46800,
+          "abbreviation": "+13"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Auckland",
+      "aliases": [
+        "Antarctica/McMurdo",
+        "Antarctica/South_Pole",
+        "NZ"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 46800,
+          "abbreviation": "NZDT"
+        },
+        {
+          "start": 1775311200,
+          "offset": 43200,
+          "abbreviation": "NZST"
+        },
+        {
+          "start": 1790431200,
+          "offset": 46800,
+          "abbreviation": "NZDT"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Bougainville",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Chatham",
+      "aliases": [
+        "NZ-CHAT"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 49500,
+          "abbreviation": "+1345"
+        },
+        {
+          "start": 1775311200,
+          "offset": 45900,
+          "abbreviation": "+1245"
+        },
+        {
+          "start": 1790431200,
+          "offset": 49500,
+          "abbreviation": "+1345"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Easter",
+      "aliases": [
+        "Chile/EasterIsland"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -18000,
+          "abbreviation": "-05"
+        },
+        {
+          "start": 1775358000,
+          "offset": -21600,
+          "abbreviation": "-06"
+        },
+        {
+          "start": 1788667200,
+          "offset": -18000,
+          "abbreviation": "-05"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Efate",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Fakaofo",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 46800,
+          "abbreviation": "+13"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Fiji",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Galapagos",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -21600,
+          "abbreviation": "-06"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Gambier",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -32400,
+          "abbreviation": "-09"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Guadalcanal",
+      "aliases": [
+        "Pacific/Pohnpei",
+        "Pacific/Ponape"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Guam",
+      "aliases": [
+        "Pacific/Saipan"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "ChST"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Honolulu",
+      "aliases": [
+        "HST",
+        "Pacific/Johnston",
+        "US/Hawaii"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -36000,
+          "abbreviation": "HST"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Kanton",
+      "aliases": [
+        "Pacific/Enderbury"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 46800,
+          "abbreviation": "+13"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Kiritimati",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 50400,
+          "abbreviation": "+14"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Kosrae",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Kwajalein",
+      "aliases": [
+        "Kwajalein"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Marquesas",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -34200,
+          "abbreviation": "-0930"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Nauru",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Niue",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -39600,
+          "abbreviation": "-11"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Norfolk",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        },
+        {
+          "start": 1775314800,
+          "offset": 39600,
+          "abbreviation": "+11"
+        },
+        {
+          "start": 1791039600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Noumea",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 39600,
+          "abbreviation": "+11"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Pago_Pago",
+      "aliases": [
+        "Pacific/Midway",
+        "Pacific/Samoa",
+        "US/Samoa"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -39600,
+          "abbreviation": "SST"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Palau",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 32400,
+          "abbreviation": "+09"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Pitcairn",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -28800,
+          "abbreviation": "-08"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Port_Moresby",
+      "aliases": [
+        "Antarctica/DumontDUrville",
+        "Pacific/Chuuk",
+        "Pacific/Truk",
+        "Pacific/Yap"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 36000,
+          "abbreviation": "+10"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Rarotonga",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -36000,
+          "abbreviation": "-10"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Tahiti",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": -36000,
+          "abbreviation": "-10"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Tarawa",
+      "aliases": [
+        "Pacific/Funafuti",
+        "Pacific/Majuro",
+        "Pacific/Wake",
+        "Pacific/Wallis"
+      ],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 43200,
+          "abbreviation": "+12"
+        }
+      ]
+    },
+    {
+      "value": "Pacific/Tongatapu",
+      "aliases": [],
+      "periods": [
+        {
+          "start": 1767225600,
+          "offset": 46800,
+          "abbreviation": "+13"
+        }
+      ]
+    }
+  ]
+}
