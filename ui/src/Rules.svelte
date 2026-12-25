@@ -3,6 +3,7 @@
   import { request } from './api.js';
   import Dropdown from './Dropdown.svelte';
   import ConfirmDialog from './ConfirmDialog.svelte';
+  import DNSResponseEditor from './DNSResponseEditor.svelte';
   import { canManageRules } from './zoneRoles.js';
 
   export let zone;
@@ -107,7 +108,7 @@
     if (draftState() !== pristine && !await confirmDialog.ask('Discard unsaved changes?', 'Your unsaved rule changes will be lost. This cannot be undone.', 'Discard changes')) return;
     const response = emptyResponse();
     if (rule.response?.protocol === 'http') response.http = { ...response.http, ...rule.response.http };
-    if (rule.response?.protocol === 'dns') response.dns = { ...response.dns, ...rule.response.dns };
+    if (rule.response?.protocol === 'dns') response.dns = { ...response.dns, ...structuredClone(rule.response.dns) };
     if (rule.response?.protocol === 'smtp') response.smtp = { ...response.smtp, ...rule.response.smtp };
     customResponse = Boolean(rule.response?.protocol);
     headerLines = Object.entries(response.http.headers || {}).map(([name, value]) => `${name}: ${value}`).join('\n');
@@ -236,17 +237,7 @@
           <label>Body<textarea rows="7" placeholder="Response body returned to the caller" bind:value={draft.response.http.body} disabled={!canEdit}></textarea></label>
         </div>
       {:else if customResponse && draft.protocol === 'dns'}
-        <div class="response-settings">
-          <div class="response-grid">
-            <label>Record type<Dropdown label="Record type" bind:value={draft.response.dns.type} disabled={!canEdit} options={['A', 'AAAA', 'TXT', 'CNAME', 'MX', 'NS', 'NXDOMAIN'].map((type) => ({ value: type, label: type }))} /></label>
-            {#if draft.response.dns.type !== 'NXDOMAIN'}<label>TTL (seconds)<input type="number" min="0" max="4294967295" required bind:value={draft.response.dns.ttl} disabled={!canEdit} /></label>{/if}
-          </div>
-          {#if draft.response.dns.type !== 'NXDOMAIN'}
-            <label>Record value<input placeholder={draft.response.dns.type === 'TXT' ? 'custom proof text' : 'address or target hostname'} required bind:value={draft.response.dns.value} disabled={!canEdit} /></label>
-            {#if draft.response.dns.type === 'MX'}<label>MX preference<input type="number" min="0" max="65535" required bind:value={draft.response.dns.preference} disabled={!canEdit} /></label>{/if}
-          {/if}
-          <p class="hint">The record is returned for matching DNS query types. Active ACME challenge TXT records take precedence.</p>
-        </div>
+        <DNSResponseEditor bind:dns={draft.response.dns} disabled={!canEdit} />
       {:else if customResponse && draft.protocol === 'smtp'}
         <div class="response-settings">
           <div class="response-grid">

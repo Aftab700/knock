@@ -127,7 +127,7 @@ func (h *Handler) ServeDNS(w mdns.ResponseWriter, req *mdns.Msg) {
 		challenge := zone != "" && question.Qtype == mdns.TypeTXT && len(resp.Answer) != 0
 		if !dashboardDNS {
 			ctx, cancel := context.WithTimeout(context.Background(), 2*time.Second)
-			result, err := h.Store.Record(ctx, db.Event{Protocol: "dns", Kind: "query", Host: strings.TrimSuffix(name, "."), Zone: zone, Port: 53, Remote: w.RemoteAddr().String(), Data: map[string]any{"type": dnsCodeName(mdns.TypeToString, "TYPE", question.Qtype), "class": dnsCodeName(mdns.ClassToString, "CLASS", question.Qclass), "question_count": len(req.Question), "opcode": req.Opcode}})
+			result, err := h.Store.Record(ctx, db.Event{Protocol: "dns", Kind: "query", Host: strings.TrimSuffix(name, "."), Zone: zone, Port: 53, Remote: w.RemoteAddr().String(), SkipResponse: challenge, Data: map[string]any{"type": dnsCodeName(mdns.TypeToString, "TYPE", question.Qtype), "class": dnsCodeName(mdns.ClassToString, "CLASS", question.Qclass), "question_count": len(req.Question), "opcode": req.Opcode}})
 			cancel()
 			if err != nil {
 				events.LogError(h.Logger, "save DNS event", err)

@@ -21,6 +21,16 @@ var migrationSteps = [...]migrationStep{
 	{name: "002_single_administrator", apply: applySingleAdministrator},
 	{name: "003_manage_templates", apply: applyManageTemplates},
 	{name: "004_interaction_retention", apply: applyInteractionRetention},
+	{name: "005_dns_response_sequence", apply: applyDNSResponseSequence},
+}
+
+func applyDNSResponseSequence(ctx context.Context, tx *sql.Tx) error {
+	schema, err := migrationFiles.ReadFile("migrations/005_dns_response_sequence.sql")
+	if err != nil {
+		return err
+	}
+	_, err = tx.ExecContext(ctx, string(schema))
+	return err
 }
 
 func applyInteractionRetention(ctx context.Context, tx *sql.Tx) error {

@@ -26,10 +26,17 @@ type HTTP struct {
 }
 
 type DNS struct {
-	Type       string `json:"type"`
-	Value      string `json:"value"`
-	TTL        uint32 `json:"ttl"`
-	Preference uint16 `json:"preference,omitempty"`
+	Type       string       `json:"type"`
+	Value      string       `json:"value"`
+	TTL        uint32       `json:"ttl"`
+	Preference uint16       `json:"preference,omitempty"`
+	Sequence   *DNSSequence `json:"sequence,omitempty"`
+}
+
+type DNSSequence struct {
+	FirstCount  int `json:"first_count"`
+	SecondCount int `json:"second_count"`
+	Second      DNS `json:"second"`
 }
 
 type SMTP struct {
@@ -114,6 +121,18 @@ func validHeaderName(name string) bool {
 }
 
 func (r DNS) validate() error {
+	if r.Sequence != nil {
+		s := r.Sequence
+		if s.FirstCount < 1 || s.FirstCount > 1000000 || s.SecondCount < 1 || s.SecondCount > 1000000 {
+			return fmt.Errorf("DNS sequence counts must be between 1 and 1000000")
+		}
+		if s.Second.Sequence != nil || s.Second.Type != r.Type {
+			return fmt.Errorf("DNS sequence responses must have the same record type and cannot be nested")
+		}
+		if err := s.Second.validate(); err != nil {
+			return fmt.Errorf("second DNS response: %w", err)
+		}
+	}
 	if r.Type == "NXDOMAIN" {
 		return nil
 	}

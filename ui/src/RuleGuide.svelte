@@ -224,7 +224,7 @@ smtp.Headers["Subject"][0] matches "(?i)(invoice|payment|password)"`;
         <p>Leave <strong>Return a custom response</strong> off to log rule matches while using the listener’s normal reply. Turn it on to configure a response for the selected protocol.</p>
         <ul>
           <li><strong>HTTP:</strong> set a status, content type, headers, and body. The response is returned for a matching HTTP request.</li>
-          <li><strong>DNS:</strong> choose an answer type and value. The configured answer is used when it applies to the query type; an NXDOMAIN response has no record value.</li>
+          <li><strong>DNS:</strong> choose an answer type and value. Optionally alternate between two answers of the same type for configured request counts; the sequence repeats and counts all matches to that rule. Response edits restart the sequence. DNS caches can retain an answer for its TTL. The answer is used when it applies to the query type; NXDOMAIN has no record value.</li>
           <li><strong>SMTP:</strong> configure the reply after captured message data or an SMTP command. Authentication events still use the listener’s successful AUTH behavior.</li>
         </ul>
         <p>Expression matching and response applicability are separate. For example, a DNS expression may match a TXT query while its configured A response cannot answer that TXT query.</p>

@@ -45,6 +45,8 @@ The Administrator can select **Retention** next to a zone in **Domains & zones**
 
 In a zone's **Rules** tab, choose **Protocol** first. The expression editor then offers only that protocol's fields and examples, and the server evaluates the rule only for events of that protocol. Enable **Return a custom response** to show the matching response fields. An HTTP rule can set status, headers, and body; a DNS rule can answer with A, AAAA, TXT, CNAME, MX, NS, or NXDOMAIN; an SMTP rule can set the `DATA` status and reply text. DNS record actions apply to matching query types; CNAME also applies to A and AAAA queries. Active ACME challenge TXT records take precedence over rule responses. SMTP `AUTH` still accepts credentials and SMTP never sends outbound mail. All matching rules are logged; the earliest created matching rule with a response for the current protocol controls the reply.
 
+DNS responses can alternate between two records of the same type. Set a request count for each response; the sequence repeats and its position is shared across all requests matching that rule, including requests whose query type cannot use the answer, requests handled by an earlier rule, and ACME challenges. Counts advance only for events admitted to capture and evaluated successfully. The position survives restarts and resets when the response configuration changes. DNS caches may retain an earlier answer for its TTL; use a low TTL when timely changes matter.
+
 ### Rule match alerts
 
 Operators can opt individual rules into alerts in one Slack or Discord channel. Knock sends the rule ID, protocol, and interaction ID when a new match is saved. Alerts work with any rule response. See [configuration](INSTALL.md#rule-match-alerts).

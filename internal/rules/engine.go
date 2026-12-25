@@ -118,8 +118,25 @@ func (e *Engine) Evaluate(ctx context.Context, eventID int64, event db.Event) (*
 			continue
 		}
 		if matched {
-			if selected == nil && rule.response.AppliesTo(event.Protocol, event.Kind, input.DNS.Type) {
-				selected = &rule.response
+			var sequenceResponse *responses.Config
+			if rule.response.DNS != nil && rule.response.DNS.Sequence != nil {
+				position, err := e.store.AdvanceDNSResponse(ctx, rule.id, rule.response)
+				if err != nil {
+					e.logger.Error("advance DNS response sequence", "rule_id", rule.id, "error", err)
+				} else {
+					chosen := rule.response
+					if position >= rule.response.DNS.Sequence.FirstCount {
+						chosen.DNS = &rule.response.DNS.Sequence.Second
+					}
+					sequenceResponse = &chosen
+				}
+			}
+			if selected == nil && !event.SkipResponse && rule.response.AppliesTo(event.Protocol, event.Kind, input.DNS.Type) {
+				if rule.response.DNS != nil && rule.response.DNS.Sequence != nil {
+					selected = sequenceResponse
+				} else {
+					selected = &rule.response
+				}
 			}
 			saved, err := e.store.SaveRuleMatch(ctx, rule.zoneID, rule.id, eventID)
 			if err != nil {

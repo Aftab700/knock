@@ -33,13 +33,14 @@ type RecordResult struct {
 }
 
 type Event struct {
-	Protocol string
-	Kind     string
-	Host     string
-	Zone     string
-	Port     int
-	Remote   string
-	Data     any
+	SkipResponse bool
+	Protocol     string
+	Kind         string
+	Host         string
+	Zone         string
+	Port         int
+	Remote       string
+	Data         any
 }
 
 func Open(ctx context.Context, dsn string) (*Store, error) {

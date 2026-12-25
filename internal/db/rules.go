@@ -169,7 +169,24 @@ func (s *Store) UpdateRule(ctx context.Context, id, zoneID int64, protocol, name
 	if err != nil {
 		return Rule{}, err
 	}
-	return scanRule(s.DB.QueryRowContext(ctx, `UPDATE rules SET protocol = $3, name = $4, expression = $5, enabled = $6, response = $7, updated_at = now() WHERE id = $1 AND zone_id = $2 RETURNING `+ruleColumns, id, zoneID, protocol, name, expression, enabled, string(raw)))
+	return scanRule(s.DB.QueryRowContext(ctx, `UPDATE rules SET protocol = $3, name = $4, expression = $5, enabled = $6, dns_response_position = CASE WHEN response IS DISTINCT FROM $7::jsonb THEN 0 ELSE dns_response_position END, response = $7, updated_at = now() WHERE id = $1 AND zone_id = $2 RETURNING `+ruleColumns, id, zoneID, protocol, name, expression, enabled, string(raw)))
+}
+
+// AdvanceDNSResponse atomically assigns a position only while the stored rule
+// still has the response that was evaluated by the caller.
+func (s *Store) AdvanceDNSResponse(ctx context.Context, id int64, response responses.Config) (int, error) {
+	raw, err := json.Marshal(response)
+	if err != nil {
+		return 0, err
+	}
+	sequence := response.DNS.Sequence
+	total := sequence.FirstCount + sequence.SecondCount
+	var next int
+	err = s.DB.QueryRowContext(ctx, `UPDATE rules SET dns_response_position = (dns_response_position + 1) % $3 WHERE id = $1 AND enabled AND response = $2::jsonb RETURNING dns_response_position`, id, string(raw), total).Scan(&next)
+	if err != nil {
+		return 0, err
+	}
+	return (next + total - 1) % total, nil
 }
 
 func (s *Store) DeleteRule(ctx context.Context, id, zoneID int64) error {

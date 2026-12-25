@@ -3,6 +3,7 @@
   import { request } from './api.js';
   import Dropdown from './Dropdown.svelte';
   import ConfirmDialog from './ConfirmDialog.svelte';
+  import DNSResponseEditor from './DNSResponseEditor.svelte';
   import { canManageRules, zoneRoleLabel } from './zoneRoles.js';
 
   export let zones = [];
@@ -281,16 +282,7 @@
         <label>Body<textarea rows="5" bind:value={responseDraft.http.body}></textarea></label>
       </div>
     {:else if customResponse && draft.rule.protocol === 'dns'}
-      <div class="response-settings">
-        <div class="response-grid">
-          <label>Record type<Dropdown label="Record type" bind:value={responseDraft.dns.type} options={['A', 'AAAA', 'TXT', 'CNAME', 'MX', 'NS', 'NXDOMAIN'].map((type) => ({ value: type, label: type }))} /></label>
-          {#if responseDraft.dns.type !== 'NXDOMAIN'}<label>TTL (seconds)<input type="number" min="0" max="4294967295" required bind:value={responseDraft.dns.ttl} /></label>{/if}
-        </div>
-        {#if responseDraft.dns.type !== 'NXDOMAIN'}
-          <label>Record value<input required bind:value={responseDraft.dns.value} /></label>
-          {#if responseDraft.dns.type === 'MX'}<label>MX preference<input type="number" min="0" max="65535" required bind:value={responseDraft.dns.preference} /></label>{/if}
-        {/if}
-      </div>
+      <DNSResponseEditor bind:dns={responseDraft.dns} />
     {:else if customResponse && draft.rule.protocol === 'smtp'}
       <div class="response-settings">
         <div class="response-grid">
