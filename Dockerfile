@@ -14,7 +14,7 @@ COPY . .
 COPY --from=ui-build /src/ui/dist ./ui/dist
 RUN CGO_ENABLED=0 go build -buildvcs=false -trimpath -ldflags="-s -w" -o /out/knock .
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates \
     && mkdir -p /data/certs \
     && chown -R 10001:10001 /data
