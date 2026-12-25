@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@codemirror/autocomplete": "^6.20.3",
+    "@codemirror/autocomplete": "^6.20.4",
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.44.4",
     "codemirror": "^6.0.2",
